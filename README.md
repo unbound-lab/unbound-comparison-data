@@ -4,7 +4,7 @@ Manufacturer-sourced comparison datasets for 42 product categories (Japanese mar
 メーカー公式一次情報のみで構築した、42ジャンルの商品・サービス比較データセットです。
 
 - **Website / ウェブサイト**: https://unbound-lab.com/database
-- **Records / 収録件数**: 1,247 items across 42 categories （42ジャンル・1,247件）
+- **Records / 収録件数**: 1,379 items across 42 categories （42ジャンル・1,379件）
 - **Source policy / 出典方針**: Every record is built exclusively from primary sources — manufacturers' official product pages and official pricing pages. No retailer listings, review sites, or secondary sources are used for specifications or prices. / 全レコードはメーカー公式製品ページ・公式料金ページのみを一次情報として作成しています。販売店の掲載情報やレビューサイト等の二次情報は、スペック・価格の根拠には使用していません。
 - **Affiliate links / アフィリエイトリンク**: None. All URLs in this dataset point to official manufacturer pages. / 本データセットにアフィリエイトリンクは含まれていません。URLはすべてメーカー公式ページを指します。
 
@@ -15,7 +15,7 @@ Manufacturer-sourced comparison datasets for 42 product categories (Japanese mar
 | 1 | Portable power stations （ポータブル電源） | 54 | [portable-power.json](data/portable-power.json) | https://unbound-lab.com/portable-power/ |
 | 2 | Robot vacuums （ロボット掃除機） | 42 | [robot-vacuum.json](data/robot-vacuum.json) | https://unbound-lab.com/robot-vacuum/ |
 | 3 | Accounting software （会計ソフト） | 28 | [accounting.json](data/accounting.json) | https://unbound-lab.com/accounting/ |
-| 4 | Travel eSIM （海外eSIM） | 113 | [esim.json](data/esim.json) | https://unbound-lab.com/esim/ |
+| 4 | Travel eSIM （海外eSIM） | 242 | [esim.json](data/esim.json) | https://unbound-lab.com/esim/ |
 | 5 | Air purifiers （空気清浄機） | 35 | [air-purifier.json](data/air-purifier.json) | https://unbound-lab.com/air-purifier/ |
 | 6 | Gaming monitors （ゲーミングモニター） | 33 | [gaming-monitor.json](data/gaming-monitor.json) | https://unbound-lab.com/gaming-monitor/ |
 | 7 | Project management tools （プロジェクト管理ツール） | 49 | [pm-tools.json](data/pm-tools.json) | https://unbound-lab.com/pm-tools/ |
@@ -46,7 +46,7 @@ Manufacturer-sourced comparison datasets for 42 product categories (Japanese mar
 | 32 | Budget mobile plans / MVNO （格安SIM) | 30 | [mvno.json](data/mvno.json) | https://unbound-lab.com/mvno/ |
 | 33 | Laptops （ノートパソコン） | 24 | [laptop.json](data/laptop.json) | https://unbound-lab.com/laptop/ |
 | 34 | Wi-Fi routers (Wi-Fiルーター) | 24 | [wifi-router.json](data/wifi-router.json) | https://unbound-lab.com/wifi-router/ |
-| 35 | Electric standing desks （電動昇降デスク） | 15 | [standing-desk.json](data/standing-desk.json) | https://unbound-lab.com/standing-desk/ |
+| 35 | Electric standing desks （電動昇降デスク） | 18 | [standing-desk.json](data/standing-desk.json) | https://unbound-lab.com/standing-desk/ |
 | 36 | Headphones （ヘッドホン） | 23 | [headphones.json](data/headphones.json) | https://unbound-lab.com/headphones/ |
 | 37 | Printers / MFPs （プリンター・複合機） | 18 | [printer.json](data/printer.json) | https://unbound-lab.com/printer/ |
 | 38 | Soundbars （サウンドバー） | 20 | [soundbar.json](data/soundbar.json) | https://unbound-lab.com/soundbar/ |
