@@ -1,10 +1,10 @@
 # UNBOUND Comparison Data
 
-Manufacturer-sourced comparison datasets for 43 product categories (Japanese market).
-メーカー公式一次情報のみで構築した、43ジャンルの商品・サービス比較データセットです。
+Manufacturer-sourced comparison datasets for 44 product categories (Japanese market).
+メーカー公式一次情報のみで構築した、44ジャンルの商品・サービス比較データセットです。
 
 - **Website / ウェブサイト**: https://unbound-lab.com/database
-- **Records / 収録件数**: 1,397 items across 43 categories （43ジャンル・1,397件）
+- **Records / 収録件数**: 1,410 items across 44 categories （44ジャンル・1,410件）
 - **Source policy / 出典方針**: Every record is built exclusively from primary sources — manufacturers' official product pages and official pricing pages. No retailer listings, review sites, or secondary sources are used for specifications or prices. / 全レコードはメーカー公式製品ページ・公式料金ページのみを一次情報として作成しています。販売店の掲載情報やレビューサイト等の二次情報は、スペック・価格の根拠には使用していません。
 - **Affiliate links / アフィリエイトリンク**: None. All URLs in this dataset point to official manufacturer pages. / 本データセットにアフィリエイトリンクは含まれていません。URLはすべてメーカー公式ページを指します。
 
@@ -55,6 +55,7 @@ Manufacturer-sourced comparison datasets for 43 product categories (Japanese mar
 | 41 | Motorcycle theft insurance & roadside assistance （バイク盗難保険・ロードサービス） | 20 | [bike-insurance.json](data/bike-insurance.json) | https://unbound-lab.com/bike-insurance/ |
 | 42 | Media & game buyback services （メディア・ゲーム買取サービス） | 24 | [media-buyback.json](data/media-buyback.json) | https://unbound-lab.com/media-buyback/ |
 | 43 | Electric pressure cookers （電気圧力鍋） | 18 | [pressure-cooker.json](data/pressure-cooker.json) | https://unbound-lab.com/pressure-cooker/ |
+| 44 | Home bread makers （ホームベーカリー） | 13 | [home-bakery.json](data/home-bakery.json) | https://unbound-lab.com/home-bakery/ |
 
 ## Data format / データ形式
 
