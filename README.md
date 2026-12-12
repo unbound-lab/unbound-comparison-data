@@ -1,10 +1,10 @@
 # UNBOUND Comparison Data
 
-Manufacturer-sourced comparison datasets for 42 product categories (Japanese market).
-メーカー公式一次情報のみで構築した、42ジャンルの商品・サービス比較データセットです。
+Manufacturer-sourced comparison datasets for 43 product categories (Japanese market).
+メーカー公式一次情報のみで構築した、43ジャンルの商品・サービス比較データセットです。
 
 - **Website / ウェブサイト**: https://unbound-lab.com/database
-- **Records / 収録件数**: 1,379 items across 42 categories （42ジャンル・1,379件）
+- **Records / 収録件数**: 1,397 items across 43 categories （43ジャンル・1,397件）
 - **Source policy / 出典方針**: Every record is built exclusively from primary sources — manufacturers' official product pages and official pricing pages. No retailer listings, review sites, or secondary sources are used for specifications or prices. / 全レコードはメーカー公式製品ページ・公式料金ページのみを一次情報として作成しています。販売店の掲載情報やレビューサイト等の二次情報は、スペック・価格の根拠には使用していません。
 - **Affiliate links / アフィリエイトリンク**: None. All URLs in this dataset point to official manufacturer pages. / 本データセットにアフィリエイトリンクは含まれていません。URLはすべてメーカー公式ページを指します。
 
@@ -54,6 +54,7 @@ Manufacturer-sourced comparison datasets for 42 product categories (Japanese mar
 | 40 | Video streaming services （動画配信サービス） | 24 | [video-streaming.json](data/video-streaming.json) | https://unbound-lab.com/video-streaming/ |
 | 41 | Motorcycle theft insurance & roadside assistance （バイク盗難保険・ロードサービス） | 20 | [bike-insurance.json](data/bike-insurance.json) | https://unbound-lab.com/bike-insurance/ |
 | 42 | Media & game buyback services （メディア・ゲーム買取サービス） | 24 | [media-buyback.json](data/media-buyback.json) | https://unbound-lab.com/media-buyback/ |
+| 43 | Electric pressure cookers （電気圧力鍋） | 18 | [pressure-cooker.json](data/pressure-cooker.json) | https://unbound-lab.com/pressure-cooker/ |
 
 ## Data format / データ形式
 
